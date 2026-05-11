@@ -1,0 +1,40 @@
+src/controllers/employeeController.ts(15,41): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(filter?: _QueryFilter<{ _id: ObjectId; createdAt: Date; updatedAt: Date; $assertPopulated: <Paths = {}>(path: string | string[], values?: Partial<Paths> | undefined) => Omit<...> & Paths; ... 223 more ...; department: string; }> | undefined, projection?: ProjectionType<...> | ... 1 more ... | undefined, options?: (QueryOptions<...> & Abortable) | ... 1 more ... | undefined): Query<...>', gave the following error.
+    Argument of type '{ _id: string | string[] | undefined; organizationId: any; }' is not assignable to parameter of type '_QueryFilter<{ _id: ObjectId; createdAt: Date; updatedAt: Date; $assertPopulated: <Paths = {}>(path: string | string[], values?: Partial<Paths> | undefined) => Omit<...> & Paths; ... 223 more ...; department: string; }>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Type '{ _id: string | string[] | undefined; organizationId: any; }' is not assignable to type '{ _id?: Condition<ApplyBasicQueryCasting<ObjectId>>; createdAt?: Condition<ApplyBasicQueryCasting<Date>>; ... 225 more ...; department?: Condition<...>; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+        Types of property '_id' are incompatible.
+          Type 'string | string[] | undefined' is not assignable to type 'Condition<ApplyBasicQueryCasting<ObjectId>>'.
+            Type 'undefined' is not assignable to type 'Condition<ApplyBasicQueryCasting<ObjectId>>'.
+  Overload 2 of 4, '(filter?: Query<any, any, {}, unknown, "find", Record<string, never>> | undefined, projection?: ProjectionType<IEmployee> | null | undefined, options?: (QueryOptions<...> & Abortable) | ... 1 more ... | undefined): Query<...>', gave the following error.
+    Object literal may only specify known properties, and '_id' does not exist in type 'Query<any, any, {}, unknown, "find", Record<string, never>>'.
+src/controllers/employeeController.ts(46,15): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and '_id' does not exist in type 'Query<any, any, {}, unknown, "find", Record<string, never>>'.
+src/controllers/employeeController.ts(62,41): error TS2769: No overload matches this call.
+  Overload 1 of 6, '(filter?: _QueryFilter<{ _id: ObjectId; createdAt: Date; updatedAt: Date; $assertPopulated: <Paths = {}>(path: string | string[], values?: Partial<Paths> | undefined) => Omit<...> & Paths; ... 223 more ...; department: string; }> | null | undefined, options?: QueryOptions<...> | ... 1 more ... | undefined): Query<...>', gave the following error.
+    Argument of type '{ _id: string | string[] | undefined; organizationId: any; }' is not assignable to parameter of type '_QueryFilter<{ _id: ObjectId; createdAt: Date; updatedAt: Date; $assertPopulated: <Paths = {}>(path: string | string[], values?: Partial<Paths> | undefined) => Omit<...> & Paths; ... 223 more ...; department: string; }>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Type '{ _id: string | string[] | undefined; organizationId: any; }' is not assignable to type '{ _id?: Condition<ApplyBasicQueryCasting<ObjectId>>; createdAt?: Condition<ApplyBasicQueryCasting<Date>>; ... 225 more ...; department?: Condition<...>; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+        Types of property '_id' are incompatible.
+          Type 'string | string[] | undefined' is not assignable to type 'Condition<ApplyBasicQueryCasting<ObjectId>>'.
+            Type 'undefined' is not assignable to type 'Condition<ApplyBasicQueryCasting<ObjectId>>'.
+  Overload 2 of 6, '(filter?: Query<any, any, {}, unknown, "find", Record<string, never>> | null | undefined, options?: QueryOptions<IEmployee> | null | undefined): Query<...>', gave the following error.
+    Object literal may only specify known properties, and '_id' does not exist in type 'Query<any, any, {}, unknown, "find", Record<string, never>>'.
+src/controllers/visitorController.ts(15,39): error TS2769: No overload matches this call.
+  Overload 1 of 4, '(filter?: _QueryFilter<{ _id: ObjectId; name: string; createdAt: Date; updatedAt: Date; $assertPopulated: <Paths = {}>(path: string | string[], values?: Partial<Paths> | undefined) => Omit<...> & Paths; ... 223 more ...; status: VisitorStatus; }> | undefined, projection?: ProjectionType<...> | ... 1 more ... | undefined, options?: (QueryOptions<...> & Abortable) | ... 1 more ... | undefined): Query<...>', gave the following error.
+    Argument of type '{ _id: string | string[] | undefined; organizationId: any; }' is not assignable to parameter of type '_QueryFilter<{ _id: ObjectId; name: string; createdAt: Date; updatedAt: Date; $assertPopulated: <Paths = {}>(path: string | string[], values?: Partial<Paths> | undefined) => Omit<...> & Paths; ... 223 more ...; status: VisitorStatus; }>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Type '{ _id: string | string[] | undefined; organizationId: any; }' is not assignable to type '{ _id?: Condition<ApplyBasicQueryCasting<ObjectId>>; name?: Condition<ApplyBasicQueryCasting<string>>; ... 226 more ...; status?: Condition<...>; }' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+        Types of property '_id' are incompatible.
+          Type 'string | string[] | undefined' is not assignable to type 'Condition<ApplyBasicQueryCasting<ObjectId>>'.
+            Type 'undefined' is not assignable to type 'Condition<ApplyBasicQueryCasting<ObjectId>>'.
+  Overload 2 of 4, '(filter?: Query<any, any, {}, unknown, "find", Record<string, never>> | undefined, projection?: ProjectionType<IVisitor> | null | undefined, options?: (QueryOptions<...> & Abortable) | ... 1 more ... | undefined): Query<...>', gave the following error.
+    Object literal may only specify known properties, and '_id' does not exist in type 'Query<any, any, {}, unknown, "find", Record<string, never>>'.
+src/controllers/visitorController.ts(51,15): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and '_id' does not exist in type 'Query<any, any, {}, unknown, "find", Record<string, never>>'.
+src/utils/auth.ts(13,16): error TS2769: No overload matches this call.
+  Overload 1 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: null, options?: (SignOptions & { algorithm: "none"; }) | undefined): string', gave the following error.
+    Argument of type 'string' is not assignable to parameter of type 'null'.
+  Overload 2 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: Buffer<ArrayBufferLike> | Secret | PrivateKeyInput | JsonWebKeyInput, options?: SignOptions | undefined): string', gave the following error.
+    Type 'string' is not assignable to type 'number | StringValue | undefined'.
+  Overload 3 of 5, '(payload: string | object | Buffer<ArrayBufferLike>, secretOrPrivateKey: Buffer<ArrayBufferLike> | Secret | PrivateKeyInput | JsonWebKeyInput, callback: SignCallback): void', gave the following error.
+    Object literal may only specify known properties, and 'expiresIn' does not exist in type 'SignCallback'.
